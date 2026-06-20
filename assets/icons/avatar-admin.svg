@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#grad)" stroke="url(#glow)" stroke-width="2.5" />
+  <!-- Inner circular pattern -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4 2" stroke-width="1" />
+  <!-- Avatar Silhouette -->
+  <!-- Head -->
+  <circle cx="50" cy="38" r="14" fill="#10b981" opacity="0.85" />
+  <!-- Body/Shoulders -->
+  <path d="M24,72 C24,56 34,54 50,54 C66,54 76,56 76,72 C76,78 70,80 50,80 C30,80 24,78 24,72 Z" fill="#22d3ee" opacity="0.85" />
+</svg>
